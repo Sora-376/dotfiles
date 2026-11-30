@@ -1,0 +1,10 @@
+[window]
+dimensions = { columns = 130, lines = 36 }
+opacity = 0.7
+blur = true
+
+[font]
+normal = { family = "MesloLGS NF" , style = "Regular" }
+
+[terminal]
+shell = { program = "/usr/bin/fish" }
