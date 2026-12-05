@@ -18,6 +18,10 @@ return {
     init = function()
       vim.g.barbar_auto_setup = false
     end,
+    opts = {
+      animation = true,
+    },
+    version = '^1.0.0',
   },
   {
     'nvim-lualine/lualine.nvim',
@@ -27,6 +31,7 @@ return {
   },
   {
     "folke/trouble.nvim",
+    opts = {},
     cmd = "Trouble",
     keys = {
       {

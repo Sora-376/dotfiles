@@ -2,12 +2,14 @@ return {
   {
     "folke/todo-comments.nvim",
     dependencies = { "nvim-lua/plenary.nvim" },
+    opts = {},
   },
   {
     "windwp/nvim-autopairs",
     lazy = false,
     event = "InsertEnter",
     config = true
+    opts = {},
   },
   {
     'nvim-treesitter/nvim-treesitter',
@@ -26,5 +28,8 @@ return {
   {
     "lukas-reineke/indent-blankline.nvim",
     main = "ibl",
+    ---@module "ibl"
+    ---@type ibl.config
+    opts = {},
   },
 }
