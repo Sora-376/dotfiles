@@ -21,7 +21,6 @@ return {
     opts = {
       animation = true,
     },
-    version = '^1.0.0',
   },
   {
     'nvim-lualine/lualine.nvim',
